@@ -9,7 +9,7 @@
   "private": null,
   "type": "module",
   "scripts": {
-    "start": "node init && nodemon index.js"
+    "start": "nodemon index.js"
   },
   "devDependencies": {
     "nodemon": "^3.0.2"
